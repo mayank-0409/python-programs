@@ -37,3 +37,8 @@ print(a / b)  # Output - 3.3333333333333335
 # ii. Floor Division - It is division operator which is used to get the exact division output, removing the decimal values. Floor Division will support only integer and float datatype.
 a, b = 10, 3
 print(a // b)  # Output - 3
+
+# iii. Modulus Division - It is division operator which is used to get the remainder of the division output. Modulus Division will support only integer and float datatype.
+a, b = 10, 3
+print(a % b)  # Output - 1
+
