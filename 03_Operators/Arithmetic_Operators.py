@@ -32,4 +32,8 @@ print(a * b)  # Output - 50
 # i. True Division - It is division which is used to get the exact division output along with decimal values.
 # Syntax - Operand 1 / Operand 2 ( True Division will support for Single value Datatype but not for Collection Datatype )
 a, b = 10, 3
-print(a / b)  # Output - 3.3333333333333335
+print(a / b)  # Output - 3.3333333333333335 
+
+# ii. Floor Division - It is division operator which is used to get the exact division output, removing the decimal values. Floor Division will support only integer and float datatype.
+a, b = 10, 3
+print(a // b)  # Output - 3
