@@ -42,3 +42,6 @@ print(a // b)  # Output - 3
 a, b = 10, 3
 print(a % b)  # Output - 1
 
+# iv. Power Operator - It is operator which is used to get multiple operand for n numberof time.
+a, b = 2, 3
+print(a ** b)  # Output - 8
