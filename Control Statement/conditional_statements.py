@@ -15,6 +15,31 @@ num = 3
 if num % 2 == 0:
     print("is even")
 
+# Q : Write a program to check whether the given number is positive.
+num = -3    
+if num >= 0:
+    print("The given number is positive")
+
+# Q : Write a program to check whether the the given number is divisible by 5 and 3.
+num = 7
+if num % 5 == 0 and num % 3 == 0:
+    print("The given number is divisible by 5 and 3")
+
+# Q : Write a program to check whether the given string starts with vowel.
+st = "apple"
+if st.startswith(('a', 'e', 'i', 'o', 'u')):
+    print("The given string starts with vowel")
+
+# Q : Write a program to check whether the given character is uppercase.
+st = "Mayank"
+if st.upper() == st:
+    print("The given character is uppercase")
+
+# Q : Write a program to check whether the given data is list.
+data = [1,2,3]
+if type(data) == list:
+    print("The given data is list")
+
 # 2. if-else 
 # 3. if-elif-else 
 # 4. nested if 
