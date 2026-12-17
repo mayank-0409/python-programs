@@ -53,5 +53,13 @@ if data.islower():
 else:
     print("The given character is not lower case")
 
+# Q : Write a program to check whether the given character is symbol or not.
+data = "@"
+if data.isalpha() or data.isdigit():
+    print("The given character is not symbol")
+else:
+    print("The given character is symbol")
+
+    
 # 3. if-elif-else 
 # 4. nested if 
