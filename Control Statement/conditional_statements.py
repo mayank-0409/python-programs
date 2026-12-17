@@ -53,13 +53,20 @@ if data.islower():
 else:
     print("The given character is not lower case")
 
-# Q : Write a program to check whether the given character is symbol or not.
+# Q : Write a program to check whether the given character is special symbol or not.
 data = "@"
 if data.isalpha() or data.isdigit():
-    print("The given character is not symbol")
+    print("The given character is not special symbol")
 else:
-    print("The given character is symbol")
+    print("The given character is special symbol")
 
-    
+# Q : Write a program to check whether the given data is single value datatype or not.
+data = 10
+if type(data) in (int, float, complex, bool, str):
+    print("The given data is single value datatype")
+else:
+    print("The given data is not single value datatype")
+
+
 # 3. if-elif-else 
 # 4. nested if 
