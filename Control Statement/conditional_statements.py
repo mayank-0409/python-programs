@@ -67,6 +67,12 @@ if type(data) in (int, float, complex, bool, str):
 else:
     print("The given data is not single value datatype")
 
+# Q : Write a program to check whether the given string is having more than 5 character or not.
+data = "Hello"
+if len(data) > 5:
+    print("The given string is having more than 5 character")
+else:
+    print("The given string is not having more than 5 character")
 
 # 3. if-elif-else 
 # 4. nested if 
