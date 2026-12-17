@@ -41,5 +41,17 @@ if type(data) == list:
     print("The given data is list")
 
 # 2. if-else 
+# Syntax - if condition:
+#              Statement
+#          else:
+#              Statement
+
+# Q : Write a program to check whether the given charater is lower case or not.
+data = "a"
+if data.islower():
+    print("The given character is lower case")
+else:
+    print("The given character is not lower case")
+
 # 3. if-elif-else 
 # 4. nested if 
