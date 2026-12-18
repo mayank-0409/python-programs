@@ -88,3 +88,8 @@ else:
 
 # Q : Write a program to check whether the given data is string or not if it is a string check whether the length of the string is multiple of 5 or not.
 
+# Q : Write a program to check whether the given data is collection datatype or not if it is a collection then check it is mutable or immutable.
+
+# Q : Write a program to check whether the given data is list or not if it is a list then check whether it is having a middle value or not.
+
+# Q : Write a program to check greatest 3 integer number without using and operator and elif keyword.
