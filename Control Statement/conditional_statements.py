@@ -75,4 +75,16 @@ else:
     print("The given string is not having more than 5 character")
 
 # 3. if-elif-else 
-# 4. nested if 
+
+# 4. nested if - Writing an if statement inside another if statement is called as nested if statement. We can have n number of if condition inside the fingle if condition. When the first condition is mandatory to go for the second condition, then we will make use of this nested if statements.
+# Syntax - if condition:
+#              if condition:
+#                  Statement
+#              else:
+#                  Statement
+#          else:
+#              Statement
+
+
+# Q : Write a program to check whether the given data is string or not if it is a string check whether the length of the string is multiple of 5 or not.
+
