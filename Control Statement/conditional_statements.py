@@ -103,5 +103,11 @@ if type(data) in (list, tuple, set):
         print("The given data is an immutable tuple or set")
 
 # Q : Write a program to check whether the given data is list or not if it is a list then check whether it is having a middle value or not.
+data = [1, 2, 3]
+if type(data) == list:
+    if len(data) % 2 != 0:
+        print("The given list is having a middle value")
+    else:
+        print("The given list is not having a middle value")
 
 # Q : Write a program to check greatest 3 integer number without using and operator and elif keyword.
