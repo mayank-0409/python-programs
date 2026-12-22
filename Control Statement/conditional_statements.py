@@ -87,8 +87,20 @@ else:
 
 
 # Q : Write a program to check whether the given data is string or not if it is a string check whether the length of the string is multiple of 5 or not.
+data = "HelloWorld"
+if type(data) == str:
+    if len(data) % 5 == 0:
+        print("The given string is multiple of 5")
+    else:
+        print("The given string is not multiple of 5")
 
 # Q : Write a program to check whether the given data is collection datatype or not if it is a collection then check it is mutable or immutable.
+data = [1, 2, 3]
+if type(data) in (list, tuple, set):
+    if isinstance(data, list):
+        print("The given data is a mutable list")
+    else:
+        print("The given data is an immutable tuple or set")
 
 # Q : Write a program to check whether the given data is list or not if it is a list then check whether it is having a middle value or not.
 
